@@ -1,0 +1,106 @@
+/* Professional and modern Ninja Design */
+body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.quiz-wrapper {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff5722; /* Naruto Orange */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    margin-bottom: 25px;
+}
+
+#quiz-card {
+    margin-top: 20px;
+}
+
+#question-header {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #e2e8f0;
+}
+
+#answers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Stunning Interactive Buttons */
+button {
+    background: linear-gradient(90deg, #ff5722, #ff7043);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 87, 34, 0.3);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 87, 34, 0.5);
+    background: linear-gradient(90deg, #e64a19, #ff5722);
+}
+
+#try-again-button {
+    background: linear-gradient(90deg, #00b4db, #0083b0);
+    box-shadow: 0 4px 15px rgba(0, 180, 219, 0.3);
+    margin-top: 25px;
+}
+
+#try-again-button:hover {
+    background: linear-gradient(90deg, #0083b0, #00b4db);
+    box-shadow: 0 6px 20px rgba(0, 180, 219, 0.5);
+}
+
+/* Beautiful Verdict Display */
+#final-verdict-box {
+    animation: fadeIn 0.8s ease;
+}
+
+#character-name-display {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #00ffcc; /* Epic Neon Glow */
+    margin: 15px 0;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+}
+
+#character-description-display {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    padding: 0 10px;
+}
+
+/* Utility to hide elements */
+.hidden-element {
+    display: none !important;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

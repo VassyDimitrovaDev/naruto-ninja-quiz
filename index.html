@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konoha Ninja Quiz 🦊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container of the application -->
+    <div class="quiz-wrapper">
+        <h1>Which Konoha Ninja Are You? 🦊🍥</h1>
+        
+        <!-- This container handles the questions dynamically -->
+        <div id="quiz-card">
+            <h2 id="question-header">Loading the ninja exam...</h2>
+            <div id="answers-list">
+                <!-- Answer buttons will be injected here via JavaScript -->
+            </div>
+        </div>
+
+        <!-- This container displays the final verdict -->
+        <div id="final-verdict-box" class="hidden-element">
+            <h2>Your Ninja Path (Nindo) is revealed!</h2>
+            <div id="character-avatar-placeholder"></div>
+            <p id="character-name-display"></p>
+            <p id="character-description-display"></p>
+            <button id="try-again-button">Walk another path 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
